@@ -5,8 +5,7 @@ import { useState, useRef, useEffect, useCallback } from 'react';
 import { debugLog } from '@/lib/logger';
 
 const BACKEND_URL =
-    process.env.NEXT_PUBLIC_BACKEND_URL ||
-    'https://flirtatiously-chalcolithic-bria.ngrok-free.dev';
+    process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:3001';
 const WS_SCHEME = BACKEND_URL.startsWith('https://') ? 'wss:' : 'ws:';
 const WS_HOST = BACKEND_URL.replace(/^https?:\/\//, '');
 
