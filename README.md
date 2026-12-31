@@ -1,5 +1,7 @@
 # chat-demo — web client for the chat platform
 
+**Live interactive demo:** [link2004tw.github.io/projects/chat-platform/](https://link2004tw.github.io/projects/chat-platform/) — screen tour, encrypted code-word dictionary and code-word message demos for the platform.
+
 A Next.js (App Router) web client for the [`chat-system`](https://github.com/Link2004tw/chat-system)
 backend. It talks to the same Fastify + CouchDB + Clerk API as the Flutter
 client ([`linkchat`](https://github.com/Link2004tw/linkchat)).
